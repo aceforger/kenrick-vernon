@@ -17,7 +17,6 @@ Vernon's writing is characterized by clarity, intellectual honesty, and a genuin
     'Religious Text Analysis',
     'Historical Research Expert',
     'Critical Thinking Advocate',
-    'Accessible Theology',
     'Thought-Provoking Author',
   ],
 };
